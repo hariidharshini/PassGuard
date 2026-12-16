@@ -22,9 +22,13 @@ PassGuard is a Python-based project that checks password strength and provides s
 3. Run the command:
 
    `python passguard.py`
+   
+## Ethical and Legal Note
 
-## Ethical Note
-Use this project only for testing sample passwords locally. Never enter or share your real passwords.
+- This project is designed for local password-strength testing using sample passwords.
+- Never enter or share real passwords.
+- Never test passwords on systems without the owner's permission.
+- Use security testing only on systems you own or have explicit permission to test.
 
 ## Developed by
 Hari Dharshini
